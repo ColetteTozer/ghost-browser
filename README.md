@@ -10,4 +10,4 @@ This project exists because I got tired of "Privacy Browsers" that break the web
 3. **The Void:** Deletion is Annihilation.
 
 ## 📥 Download
-[LINK TO GITHUB RELEASES]
+[https://github.com/ColetteTozer/ghost-browser/releases/tag/v0.0.4-alpha]
